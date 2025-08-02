@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "441441168971",
+    "firebase_url": "https://blogapp-9473a-default-rtdb.firebaseio.com",
+    "project_id": "blogapp-9473a",
+    "storage_bucket": "blogapp-9473a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441441168971:android:2e17aabb02f0d55047a7ce",
+        "android_client_info": {
+          "package_name": "com.v2v.blogapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_q1B2imOuxDGTYttjEM6f27lBzFXoeyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
